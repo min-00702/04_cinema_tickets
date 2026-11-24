@@ -1,5 +1,6 @@
 import pytest
 
+# random comment
 from src.cinema_price import ticket_price
 
 
